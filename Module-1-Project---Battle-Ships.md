@@ -6,7 +6,7 @@ The ocean map is represented by a 10 by 10 grid of different characters. The gri
 
 Once you create your 2D array you need a way to display it to the user so they can choose coordinates. You should display your array surrounded by indexes like below:
 
-initial screen
+![initial screen](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/e210b75d6f2b1270d4657ab8d6358a9d/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/1-initialScreen.png)
 
 To do this you should create a method that prints out the above by looping over the array and adding the indexes and pipe characters before and after each row. You will want to use a nested for loop to print this two dimensional image.
 
@@ -41,7 +41,7 @@ You should store the player's ships within the OceanMap as '1'. That way you kno
 
 Once the user is finished placing a ship you should print out the map so they can see the current state of their ships.
 
-battle ships
+![battle ships](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/7baeab8a0438e6f9d85b8f90fa69577c/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/2-battleShip.png)
 
 Step 3 – Deploy computer’s ships
 
@@ -55,7 +55,7 @@ If the computer tries to place the ship somewhere it can't be, regenerate random
 
 You should store the computer's ships within the OceanMap as '2' and they should be invisible on the ocean map. This is because the game is to have the player guess where the ships are, so you don't want to give the game away by showing the location of the computer's ships. Thus, as the ships are being deployed you want to give the user some feedback about what is happening like so:
 
-deployed ships
+![deployed ships](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/ec4cbb8a395cdec27dc7ba4e5d7cd5d2/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/3-shipDeployed.png)
 
 You should generate each line of output each time you successfully place a ship based on random coordinates.
 
@@ -65,7 +65,7 @@ Once the player and computer have placed their ships it's time to start the batt
 
 When the player enters X and Y coordinates you should check if those coordinates are valid within the Ocean Map and haven't been guessed by the user yet, keep re-prompting until the user enters a valid guess. Once the guess is valid your program needs to evaluate the result of the move.
 
-deployed ships
+![deployed ships](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/9d44066122f8a39288fa30ea86b373c4/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/4-enterCoordinates.png)
 
 There are three possible results of a valid guess:
 
@@ -82,7 +82,7 @@ In all of these cases you should mark the coordinates on the ocean map, so the p
 Computer's Turn
 After the player guesses a coordinate it's the computer's turn to guess. The computer's attack should be two randomly generated coordinates. You will need to keep generating random numbers until you get a valid guess, meaning a location that is within the bounds of the board and the computer hasn't already guessed. Once the computer makes a valid guess, you want to print a little update to the user:
 
-computer miss
+![computer miss](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/d03acfdb22d8fe6de8e0436d7eb1410a/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/5-computerMiss.png)
 
 When the computer produces a valid guess there are three possible outcomes:
 
@@ -97,15 +97,15 @@ You should inform the user "Computer missed".
 You do not need to mark the map with the missed computer guesses, however you will want to decide a way to store this information in your map so the computer doesn't duplicate guesses later.
 This is how the screen will look after couple turns
 
-turn map
+![turn map](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/3641d1739f603f8e3f6ee29e09ff4fe5/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/7-coupleTurns.png)
 
 The battle will continue to run until one of the players is out of ships.
 
 Step 5 - Game Over
 When the user and computer are done guessing, display the current state of the ocean map and score.
 
-ocean map
+![ocean map](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/3be01c490e6cb7616a9ceb89b59ce1fe/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/6-oceanMap.png)
 
 The game is over when one player or computer has no ship left.
 
-game over
+![game over](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/72c1c3336521c4dbd5bfadc164f7841e/asset-v1:Microsoft+DEV277x+3T2018+type@asset+block/8-gameOver.png)
